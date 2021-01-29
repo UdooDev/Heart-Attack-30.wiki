@@ -8,3 +8,4 @@ $ curl -O https://bootstrap.pypa.io/get-pip.py // baixa o pip
 $ python3 get-pip.py //instala o pip
 $ pip install flask // instala a biblioteca pip que cria o servidor de api pythomn
 $ pip install pandas// biblioteca de tratamento de tabelas csv
+$ pip install -U scikit-learn // instala  a inteligencia artificial
